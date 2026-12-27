@@ -9,7 +9,7 @@ I'm a Computer Engineering student at Ashesi University who likes building from 
 | Project | What it does | My role | Stack |
 | :--- | :--- | :--- | :--- |
 | [**Automation Projects**](https://github.com/Cal-star/Automation-Projects) | A growing collection of practical workflows and scripts—starting with a Form-to-Sheet + automated email alert system using Tally, Make.com, and Google Apps Script. | Solo | Make.com, Google Apps Script, JavaScript |
-| [**MIPS Pipelined Processor**](https://github.com/Cal-star/mips-pipelined-processor) | Five-stage pipelined MIPS processor with hazard detection, forwarding, stall, and branch-flush logic, verified against the MARS simulator. | Team of 5 (CS331 Group 5). Built, audited, and verified the pipelined datapath and hazard logic. | Logisim Evolution, MIPS Assembly |
+| [**MIPS Pipelined Processor**](https://github.com/Cal-star/mips-pipelined-processor) | Five-stage pipelined MIPS processor with hazard detection, forwarding, stall, and branch-flush logic, verified against the MARS simulator. | Team of 5. Built, audited, and verified the pipelined datapath and hazard logic. | Logisim Evolution, MIPS Assembly |
 
 
 
