@@ -1,20 +1,22 @@
 ## Hi there 👋
 
-My name is Cal Senam Afun, a student of Ashesi University studying Computer Engineering. I am interested in exploring different fields in the digital world and building softwares!
+My name is Cal Senam Afun, a student of Ashesi University studying Computer Engineering. I am focused on workflow automation and building systems that simplify everyday tasks!
 
+### I’m currently working on:
+- **Workflow automation projects** ⚙️ — see my growing collection in [Automation-Projects](https://github.com/Cal-star/Automation-Projects)
 
-###  I’m currently learning :
-- **Web development** 🌐  
-- **Building small games** 🎮
+### I’m currently learning:
+- **Automation & integrations** 🔗 (connecting forms, APIs, and scripts)
+- **Scripting workflows** 💻 (starting with Google Apps Script and Make.com)
 
-###  I’m passionate about:
-- **Creating software that solves real problems** 💡
-- **Exploring new technologies and frameworks** 🚀
-- **Game development and interactive experiences** 🎮✨
+### I’m passionate about:
+- **Automating repetitive tasks** ⚡
+- **Solving real problems with simple, practical tools** 💡
+- **Exploring new automation technologies and workflows** 🚀
 
-###  📫 How to reach me:
+### 📫 How to reach me:
 - **Email**: afuncal188@gmail.com
-- **LinkedIn**: www.linkedin.com/in/calafun
+- **LinkedIn**: [linkedin.com/in/calafun](https://www.linkedin.com/in/calafun)
 - **GitHub**: [github.com/Cal-star](https://github.com/Cal-star)
 
 
