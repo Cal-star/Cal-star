@@ -40,7 +40,6 @@ I'm a Computer Engineering student at Ashesi University who likes building from 
 
 ---
 ### Preview Of Some Of My Projects
-
 <table>
   <tr>
     <td align="center" width="50%">
@@ -48,11 +47,14 @@ I'm a Computer Engineering student at Ashesi University who likes building from 
       <sub><b>MIPS Pipelined Processor</b></sub>
     </td>
     <td align="center" width="50%">
-      <img width="100%" alt="Simple Automation" src="https://github.com/user-attachments/assets/bdfd1ce1-b209-4e11-b18c-52f95ec1f5e8" /><br />
-      <sub><b>Simple Automation</b></sub>
+      <a href="https://coverupapp.vercel.app" target="_blank">
+        <img width="100%" alt="CoverUp" src="https://github.com/user-attachments/assets/5bc9714a-752f-49e9-98f8-9484a506cf1c" />
+      </a><br />
+      <sub><b><a href="https://coverupapp.vercel.app" target="_blank">CoverUp</a></b></sub>
     </td>
   </tr>
 </table>
+
 ### Currently exploring
 
 * **Workflow automation:** Connecting forms, webhooks, APIs, and scripts with Make.com, Google Apps Script, and self-hosted n8n.
